@@ -1,4 +1,4 @@
-Don't forget to `make clean` if this misbehave.
+Don't forget to `make clean` if something misbehaves.
 
 ## Compile for hardware
 The make motes command compiles the application for uploading on hardware. If you're not using our cluster implementation you can remove the "cluster" flag at the end of the command.
@@ -26,3 +26,6 @@ However, there exists some dependency issue when running this from the max app. 
 ## View output from running applications
 `make login MOTES=/dev/ttyUSB0`
 
+## Stuff I don't know what it does
+Since i run python3 i had to edit the hashbang of the msp430-bsl-linux file to use python2.7.
+`../../../tools/sky/msp430-bsl-linux --telosb -c /dev/ttyUSB0`
